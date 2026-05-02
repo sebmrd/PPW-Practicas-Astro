@@ -66,20 +66,3 @@ A continuación, se referencian las capturas de pantalla ubicadas en el director
 6. `02-about.png`: Captura de `http://localhost:4321/about` demostrando el enrutamiento y renderizado condicional[cite: 3].
 
 ---
-
-## Registro de Commits
-Para mantener las buenas prácticas de control de versiones, el historial del repositorio refleja el siguiente flujo de trabajo:
-
-**Fase 1:**
-* `feat: create astro-campus project with minimal template`
-* `config: add base astro.config.mjs with static output`
-* `feat: update index.astro with initial home page`
-* `docs: add README with project purpose`
-
-**Fase 2:**
-* `feat: add RecursoCard component with typed props`[cite: 3]
-* `feat: update index.astro with resource list using RecursoCard`[cite: 3]
-* `feat: add about.astro page with team info`[cite: 3]
-* `feat: add conditional rendering for environment mode`[cite: 3]
-
----
